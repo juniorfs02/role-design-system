@@ -1,0 +1,5 @@
+/* Ponto de entrada do design system: fontes, tokens e estilos base */
+@import '@fontsource-variable/bricolage-grotesque/index.css';
+@import '@fontsource-variable/atkinson-hyperlegible-next/index.css';
+@import './tokens/index.css';
+@import './base.css';

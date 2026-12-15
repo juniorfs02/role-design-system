@@ -1,0 +1,67 @@
+/*
+ * Tokens semânticos de cor.
+ *
+ * Cada token usa light-dark(claro, escuro): o valor escolhido depende do
+ * color-scheme do elemento. Por padrão o tema segue o sistema operacional
+ * (prefers-color-scheme); data-theme no <html> força um dos dois.
+ */
+:root {
+  color-scheme: light dark;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+:root {
+  /* Fundos e superfícies */
+  --color-bg: light-dark(var(--palette-sand-50), var(--palette-sand-950));
+  --color-surface: light-dark(var(--palette-white), var(--palette-sand-900));
+  --color-surface-muted: light-dark(var(--palette-sand-100), var(--palette-sand-800));
+  --color-surface-raised: light-dark(var(--palette-white), var(--palette-sand-800));
+
+  /* Texto */
+  --color-text: light-dark(var(--palette-sand-900), var(--palette-sand-50));
+  --color-text-muted: light-dark(var(--palette-sand-600), var(--palette-sand-300));
+  --color-text-disabled: light-dark(var(--palette-sand-400), var(--palette-sand-500));
+
+  /* Bordas: a "strong" tem contraste 3:1 para contornar campos */
+  --color-border: light-dark(var(--palette-sand-200), var(--palette-sand-700));
+  --color-border-strong: light-dark(var(--palette-sand-500), var(--palette-sand-400));
+
+  /* Primária */
+  --color-primary: light-dark(var(--palette-urucum-600), var(--palette-urucum-400));
+  --color-primary-hover: light-dark(var(--palette-urucum-700), var(--palette-urucum-300));
+  --color-primary-active: light-dark(var(--palette-urucum-800), var(--palette-urucum-200));
+  --color-on-primary: light-dark(var(--palette-white), var(--palette-sand-950));
+  --color-primary-subtle: light-dark(var(--palette-urucum-100), var(--palette-urucum-950));
+  --color-on-primary-subtle: light-dark(var(--palette-urucum-800), var(--palette-urucum-200));
+
+  /* Estados */
+  --color-success: light-dark(var(--palette-mata-600), var(--palette-mata-300));
+  --color-success-subtle: light-dark(var(--palette-mata-100), var(--palette-mata-950));
+  --color-on-success-subtle: light-dark(var(--palette-mata-800), var(--palette-mata-300));
+
+  --color-warning: light-dark(var(--palette-maracuja-600), var(--palette-maracuja-300));
+  --color-warning-subtle: light-dark(var(--palette-maracuja-100), var(--palette-maracuja-950));
+  --color-on-warning-subtle: light-dark(var(--palette-maracuja-800), var(--palette-maracuja-300));
+
+  --color-danger: light-dark(var(--palette-pitanga-600), var(--palette-pitanga-300));
+  --color-danger-hover: light-dark(var(--palette-pitanga-800), var(--palette-pitanga-100));
+  --color-on-danger: light-dark(var(--palette-white), var(--palette-sand-950));
+  --color-danger-subtle: light-dark(var(--palette-pitanga-100), var(--palette-pitanga-950));
+  --color-on-danger-subtle: light-dark(var(--palette-pitanga-800), var(--palette-pitanga-300));
+
+  --color-info: light-dark(var(--palette-rio-600), var(--palette-rio-300));
+  --color-info-subtle: light-dark(var(--palette-rio-100), var(--palette-rio-950));
+  --color-on-info-subtle: light-dark(var(--palette-rio-800), var(--palette-rio-300));
+
+  /* Interação */
+  --color-focus-ring: light-dark(var(--palette-urucum-700), var(--palette-urucum-300));
+  --color-overlay: light-dark(rgb(22 19 16 / 0.5), rgb(0 0 0 / 0.65));
+  --color-shadow: light-dark(rgb(53 47 41 / 0.14), rgb(0 0 0 / 0.5));
+}

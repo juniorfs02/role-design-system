@@ -1,0 +1,46 @@
+/* Espaçamento, tamanhos, raios, sombras e camadas */
+:root {
+  /* Escala de 4px */
+  --space-0: 0;
+  --space-1: 0.25rem; /* 4px */
+  --space-2: 0.5rem; /* 8px */
+  --space-3: 0.75rem; /* 12px */
+  --space-4: 1rem; /* 16px */
+  --space-5: 1.25rem; /* 20px */
+  --space-6: 1.5rem; /* 24px */
+  --space-8: 2rem; /* 32px */
+  --space-10: 2.5rem; /* 40px */
+  --space-12: 3rem; /* 48px */
+  --space-16: 4rem; /* 64px */
+  --space-20: 5rem; /* 80px */
+
+  /* Altura dos controles (botões, campos) */
+  --control-height-sm: 2rem; /* 32px */
+  --control-height-md: 2.75rem; /* 44px, alvo de toque confortável */
+  --control-height-lg: 3.25rem; /* 52px */
+
+  --content-width: 72rem;
+  --content-width-narrow: 40rem;
+
+  --border-width: 1px;
+  --border-width-thick: 2px;
+
+  --radius-sm: 0.375rem; /* 6px */
+  --radius-md: 0.625rem; /* 10px */
+  --radius-lg: 1rem; /* 16px */
+  --radius-xl: 1.5rem; /* 24px */
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px var(--color-shadow);
+  --shadow-md: 0 2px 4px var(--color-shadow), 0 6px 16px var(--color-shadow);
+  --shadow-lg: 0 4px 8px var(--color-shadow), 0 16px 40px var(--color-shadow);
+
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 2px;
+  --focus-ring: var(--focus-ring-width) solid var(--color-focus-ring);
+
+  --z-dropdown: 100;
+  --z-modal: 200;
+  --z-toast: 300;
+  --z-tooltip: 400;
+}
