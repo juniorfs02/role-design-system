@@ -1,5 +1,5 @@
-@import './palette.css';
-@import './semantic.css';
+@import './colors.css';
+@import './themes.css';
 @import './typography.css';
 @import './layout.css';
 @import './motion.css';

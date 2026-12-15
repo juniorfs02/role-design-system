@@ -1,0 +1,57 @@
+/* Paleta base. Os componentes usam as variáveis de themes.css, não estas. */
+:root {
+  --palette-white: #ffffff;
+  --palette-black: #000000;
+
+  --palette-gray-50: #f3f3f1;
+  --palette-gray-100: #e8e8e5;
+  --palette-gray-200: #d4d4d0;
+  --palette-gray-300: #b4b4b0;
+  --palette-gray-400: #8c8c88;
+  --palette-gray-500: #6b6b68;
+  --palette-gray-600: #545451;
+  --palette-gray-700: #3d3d3b;
+  --palette-gray-800: #262625;
+  --palette-gray-900: #181817;
+  --palette-gray-950: #0f0f0f;
+
+  --palette-yellow-100: #fff6bf;
+  --palette-yellow-200: #ffeb70;
+  --palette-yellow-300: #ffe03d;
+  --palette-yellow-400: #ffd400;
+  --palette-yellow-500: #f0c000;
+  --palette-yellow-600: #c99c00;
+  --palette-yellow-800: #6b5200;
+  --palette-yellow-950: #2e2400;
+
+  --palette-pink-100: #ffe0ec;
+  --palette-pink-300: #ff8fb6;
+  --palette-pink-400: #ff3d7f;
+  --palette-pink-600: #b81050;
+  --palette-pink-800: #8c0d3c;
+  --palette-pink-950: #3d0619;
+
+  --palette-green-100: #d9f5e0;
+  --palette-green-300: #6fd68e;
+  --palette-green-600: #136b34;
+  --palette-green-800: #0e5228;
+  --palette-green-950: #072914;
+
+  --palette-orange-100: #ffe9d1;
+  --palette-orange-300: #ffb366;
+  --palette-orange-600: #924900;
+  --palette-orange-800: #6e3700;
+  --palette-orange-950: #331900;
+
+  --palette-red-100: #ffe1d9;
+  --palette-red-300: #ff9a80;
+  --palette-red-600: #b3250a;
+  --palette-red-800: #861b06;
+  --palette-red-950: #3f0c02;
+
+  --palette-blue-100: #dde9ff;
+  --palette-blue-300: #8db4ff;
+  --palette-blue-600: #1f5bd1;
+  --palette-blue-800: #143d8f;
+  --palette-blue-950: #091c42;
+}

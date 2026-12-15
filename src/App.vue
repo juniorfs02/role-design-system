@@ -1,7 +1,7 @@
 <template>
   <main class="placeholder">
-    <h1 class="placeholder__title">Rolê</h1>
-    <p class="placeholder__text">Design system em construção. O app chega na fase 5.</p>
+    <h1>Rolê</h1>
+    <p>Em construção.</p>
   </main>
 </template>
 
@@ -14,13 +14,7 @@
   padding: var(--space-16) var(--space-6);
 }
 
-.placeholder__title {
-  font-size: var(--font-size-4xl);
-  font-weight: var(--font-weight-black);
-  color: var(--color-primary);
-}
-
-.placeholder__text {
-  color: var(--color-text-muted);
+h1 {
+  font-size: var(--font-size-5xl);
 }
 </style>
