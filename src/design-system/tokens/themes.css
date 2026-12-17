@@ -97,5 +97,5 @@
 
   --color-focus-ring: var(--palette-blue-300);
   --color-overlay: rgb(0 0 0 / 0.7);
-  --color-shadow: var(--palette-black);
+  --color-shadow: var(--palette-gray-600);
 }

@@ -1,7 +1,6 @@
 /* Paleta base. Os componentes usam as variáveis de themes.css, não estas. */
 :root {
   --palette-white: #ffffff;
-  --palette-black: #000000;
 
   --palette-gray-50: #f3f3f1;
   --palette-gray-100: #e8e8e5;
