@@ -1,4 +1,4 @@
-@import '@fontsource-variable/big-shoulders-display';
-@import '@fontsource-variable/atkinson-hyperlegible-next';
+@import '@fontsource/alfa-slab-one';
+@import '@fontsource-variable/ubuntu-sans';
 @import './tokens/index.css';
 @import './base.css';

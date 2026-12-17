@@ -26,15 +26,9 @@ h3,
 h4 {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: var(--font-weight-black);
+  font-weight: var(--font-weight-display);
   line-height: var(--line-height-tight);
-  letter-spacing: var(--letter-spacing-display);
   text-wrap: balance;
-}
-
-h1,
-h2 {
-  text-transform: uppercase;
 }
 
 p {

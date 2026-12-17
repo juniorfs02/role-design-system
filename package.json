@@ -18,8 +18,8 @@
     "build-storybook": "storybook build"
   },
   "dependencies": {
-    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
-    "@fontsource-variable/big-shoulders-display": "^5.3.1",
+    "@fontsource-variable/ubuntu-sans": "^5.3.1",
+    "@fontsource/alfa-slab-one": "^5.3.1",
     "vue": "^3.5.47"
   },
   "devDependencies": {

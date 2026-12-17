@@ -70,10 +70,7 @@ const sombras = ['sm', 'md', 'lg', 'float']
 
     <h2>Tipografia</h2>
     <p class="titulo-exemplo">Churrasco do Jão</p>
-    <p>
-      Títulos em <strong>Big Shoulders Display</strong>, texto em
-      <strong>Atkinson Hyperlegible Next</strong>.
-    </p>
+    <p>Títulos em <strong>Alfa Slab One</strong>, texto em <strong>Ubuntu Sans</strong>.</p>
     <table>
       <tr v-for="tamanho in tamanhos" :key="tamanho">
         <td>
@@ -190,9 +187,8 @@ code {
   margin-bottom: var(--space-2);
   font-family: var(--font-display);
   font-size: var(--font-size-5xl);
-  font-weight: var(--font-weight-black);
+  font-weight: var(--font-weight-display);
   line-height: var(--line-height-tight);
-  text-transform: uppercase;
 }
 
 table {
