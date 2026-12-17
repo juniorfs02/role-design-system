@@ -20,6 +20,7 @@
   "dependencies": {
     "@fontsource-variable/ubuntu-sans": "^5.3.1",
     "@fontsource/alfa-slab-one": "^5.3.1",
+    "@lucide/vue": "^1.93.0",
     "vue": "^3.5.47"
   },
   "devDependencies": {
