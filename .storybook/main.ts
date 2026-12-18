@@ -7,6 +7,8 @@ export default defineMain({
     name: '@storybook/vue3-vite',
     options: {},
   },
+  // Mesma ordem em que os componentes foram construídos
+  storySorts: [{ order: ['Fundamentos', 'Formulário', 'Exibição', 'Sobreposição'] }],
   core: {
     disableTelemetry: true,
   },
