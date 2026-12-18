@@ -22,3 +22,7 @@ export function iniciarTema() {
   const prefereEscuro = window.matchMedia('(prefers-color-scheme: dark)').matches
   aplicarTema(prefereEscuro ? 'dark' : 'light')
 }
+
+export function temaAtual(): Tema {
+  return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'
+}
