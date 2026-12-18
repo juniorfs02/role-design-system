@@ -2,9 +2,9 @@
 
 Um app para combinar saídas com os amigos: cada um vota na melhor data, o grupo decide o lugar e todo mundo vê quem vai levar o quê. Por trás dele tem um design system próprio, feito do zero em Vue 3, com Storybook.
 
-- **App:** _adicionar o link depois do deploy_
-- **Storybook:** _link do app_ + `/storybook`
-- **Código:** _adicionar o link do repositório_
+- **App:** https://role-design-system.netlify.app
+- **Storybook:** https://role-design-system.netlify.app/storybook/
+- **Código:** https://github.com/juniorfs02/role-design-system
 
 ![Tela inicial do Rolê no tema claro](docs/prints/inicio-claro.png)
 
