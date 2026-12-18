@@ -1,13 +1,15 @@
 import { createRouter, createWebHistory } from 'vue-router'
+import InicioPage from '../pages/InicioPage.vue'
 
-// As páginas são carregadas só quando a pessoa entra nelas
+// A tela inicial vem junto no bundle principal (é a primeira que aparece).
+// As outras são carregadas só quando a pessoa entra nelas.
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
     {
       path: '/',
       name: 'inicio',
-      component: () => import('../pages/InicioPage.vue'),
+      component: InicioPage,
       meta: { titulo: 'Seus rolês' },
     },
     {
