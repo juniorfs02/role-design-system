@@ -42,3 +42,17 @@ describe('Button', () => {
     expect(screen.getByRole('button', { name: 'Adicionar item' })).toBeInTheDocument()
   })
 })
+
+describe('Button como link', () => {
+  it('renderiza outro elemento com o visual de botão', () => {
+    render(Button, {
+      props: { as: 'a' },
+      attrs: { href: '/novo' },
+      slots: { default: 'Criar rolê' },
+    })
+
+    const link = screen.getByRole('link', { name: 'Criar rolê' })
+    expect(link).toHaveAttribute('href', '/novo')
+    expect(link).not.toHaveAttribute('type')
+  })
+})

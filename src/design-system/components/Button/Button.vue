@@ -9,6 +9,8 @@ export interface ButtonProps {
   icon?: Component
   loading?: boolean
   disabled?: boolean
+  // Para usar o visual de botão num link: as="a" ou :as="RouterLink"
+  as?: string | Component
 }
 
 const props = withDefaults(defineProps<ButtonProps>(), {
@@ -16,6 +18,7 @@ const props = withDefaults(defineProps<ButtonProps>(), {
   size: 'md',
   type: 'button',
   icon: undefined,
+  as: 'button',
 })
 
 const slots = useSlots()
@@ -23,25 +26,30 @@ const slots = useSlots()
 // Botão só com ícone precisa de aria-label (passado como atributo normal)
 const somenteIcone = computed(() => !slots.default)
 const tamanhoIcone = computed(() => ({ sm: 16, md: 18, lg: 20 })[props.size])
+
+// type e disabled só existem em <button>
+const ehBotao = computed(() => props.as === 'button')
 </script>
 
 <template>
-  <button
-    :type="type"
+  <component
+    :is="as"
+    :type="ehBotao ? type : undefined"
     class="button"
     :class="[`button--${variant}`, `button--${size}`, { 'button--icon-only': somenteIcone }]"
-    :disabled="disabled || loading"
+    :disabled="ehBotao ? disabled || loading : undefined"
     :aria-busy="loading || undefined"
   >
     <LoaderCircle v-if="loading" class="button__spinner" :size="tamanhoIcone" aria-hidden="true" />
     <component :is="icon" v-else-if="icon" :size="tamanhoIcone" aria-hidden="true" />
     <span v-if="!somenteIcone"><slot /></span>
-  </button>
+  </component>
 </template>
 
 <style scoped>
 .button {
   display: inline-flex;
+  text-decoration: none;
   align-items: center;
   justify-content: center;
   gap: var(--space-2);
